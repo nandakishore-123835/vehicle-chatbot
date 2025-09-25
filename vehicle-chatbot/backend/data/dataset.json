@@ -1,0 +1,492 @@
+[
+  {
+    "id": 1,
+    "issue": "Car won't start",
+    "reasons": [
+      "Dead or weak battery",
+      "Faulty alternator",
+      "Clogged fuel filter",
+      "Bad starter motor"
+    ]
+  },
+  {
+    "id": 2,
+    "issue": "Engine is overheating",
+    "reasons": [
+      "Low coolant level",
+      "Leaking radiator or hoses",
+      "Broken water pump",
+      "Faulty thermostat"
+    ]
+  },
+  {
+    "id": 3,
+    "issue": "Squeaking or grinding brakes",
+    "reasons": [
+      "Worn out brake pads",
+      "Warped brake rotors",
+      "Lack of lubrication on brake components",
+      "Debris caught in the caliper"
+    ]
+  },
+  {
+    "id": 4,
+    "issue": "Check Engine Light is on",
+    "reasons": [
+      "Loose or faulty gas cap",
+      "Failing oxygen (O2) sensor",
+      "Worn spark plugs or wires",
+      "Failing catalytic converter"
+    ]
+  },
+  {
+    "id": 5,
+    "issue": "Steering wheel shakes or vibrates",
+    "reasons": [
+      "Unbalanced tires",
+      "Poor wheel alignment",
+      "Worn suspension components",
+      "Warped brake rotors"
+    ]
+  },
+  {
+    "id": 6,
+    "issue": "Poor fuel economy",
+    "reasons": [
+      "Underinflated tires",
+      "Dirty air filter",
+      "Failing oxygen sensor",
+      "Old spark plugs"
+    ]
+  },
+  {
+    "id": 7,
+    "issue": "Car jerks when accelerating",
+    "reasons": [
+      "Clogged fuel filter or injectors",
+      "Dirty air filter",
+      "Worn spark plugs",
+      "Faulty mass airflow sensor"
+    ]
+  },
+  {
+    "id": 8,
+    "issue": "White smoke from exhaust",
+    "reasons": [
+      "Coolant leaking into the engine (blown head gasket)",
+      "Cracked cylinder head or engine block",
+      "Condensation (normal if it disappears quickly)"
+    ]
+  },
+  {
+    "id": 9,
+    "issue": "Blue or gray smoke from exhaust",
+    "reasons": [
+      "Burning oil",
+      "Worn piston rings",
+      "Leaking valve seals",
+      "Faulty PCV valve"
+    ]
+  },
+  {
+    "id": 10,
+    "issue": "Black smoke from exhaust",
+    "reasons": [
+      "Engine is burning too much fuel",
+      "Clogged air filter",
+      "Faulty fuel injector or pressure regulator",
+      "Bad sensor"
+    ]
+  },
+  {
+    "id": 11,
+    "issue": "Car pulling to one side",
+    "reasons": [
+      "Incorrect wheel alignment",
+      "Uneven tire pressure",
+      "Uneven tire wear",
+      "Sticking brake caliper"
+    ]
+  },
+  {
+    "id": 12,
+    "issue": "Slipping transmission",
+    "reasons": [
+      "Low transmission fluid",
+      "Worn transmission bands",
+      "Clutch problems",
+      "Solenoid issues"
+    ]
+  },
+  {
+    "id": 13,
+    "issue": "A/C not blowing cold air",
+    "reasons": [
+      "Low refrigerant level (leak in the system)",
+      "Failing AC compressor",
+      "Clogged condenser or evaporator",
+      "Electrical issue"
+    ]
+  },
+  {
+    "id": 14,
+    "issue": "Headlights are dim",
+    "reasons": [
+      "Aging or cloudy headlight lenses",
+      "Failing alternator",
+      "Corroded battery terminals",
+      "Old bulbs"
+    ]
+  },
+  {
+    "id": 15,
+    "issue": "Car makes a clicking sound when turning",
+    "reasons": [
+      "Worn CV (Constant Velocity) joint",
+      "Low power steering fluid",
+      "Worn suspension components"
+    ]
+  },
+  {
+    "id": 16,
+    "issue": "Engine runs rough at idle",
+    "reasons": [
+      "Dirty fuel injectors",
+      "Vacuum leak",
+      "Worn spark plugs",
+      "Faulty ignition coil"
+    ]
+  },
+  {
+    "id": 17,
+    "issue": "Battery light is on",
+    "reasons": [
+      "Failing alternator",
+      "Corroded or loose battery cables",
+      "Damaged serpentine belt",
+      "Old battery"
+    ]
+  },
+  {
+    "id": 18,
+    "issue": "Spongy or soft brake pedal",
+    "reasons": [
+      "Air in the brake lines",
+      "Brake fluid leak",
+      "Failing master cylinder",
+      "Worn brake hoses"
+    ]
+  },
+  {
+    "id": 19,
+    "issue": "Burning smell from engine bay",
+    "reasons": [
+      "Oil leaking onto a hot engine part",
+      "Electrical short circuit",
+      "Slipping drive belts",
+      "Overheating brakes"
+    ]
+  },
+  {
+    "id": 20,
+    "issue": "Car is leaking fluid",
+    "reasons": [
+      "Red fluid: Transmission or power steering leak",
+      "Green/Yellow fluid: Coolant leak",
+      "Brown/Black fluid: Engine oil leak",
+      "Clear fluid: Water (A/C condensation, normal)"
+    ]
+  },
+  {
+    "id": 21,
+    "issue": "Loud noise from exhaust",
+    "reasons": [
+      "Hole in the muffler",
+      "Leaking exhaust manifold gasket",
+      "Cracked exhaust pipe",
+      "Damaged catalytic converter"
+    ]
+  },
+  {
+    "id": 22,
+    "issue": "Power windows not working",
+    "reasons": [
+      "Blown fuse",
+      "Bad window motor",
+      "Faulty window switch",
+      "Damaged wiring"
+    ]
+  },
+  {
+    "id": 23,
+    "issue": "Car bounces excessively over bumps",
+    "reasons": [
+      "Worn shocks or struts",
+      "Damaged leaf springs",
+      "Overloaded vehicle"
+    ]
+  },
+  {
+    "id": 24,
+    "issue": "Engine oil pressure light is on",
+    "reasons": [
+      "Low engine oil level",
+      "Failing oil pump",
+      "Faulty oil pressure sensor",
+      "Clogged oil filter"
+    ]
+  },
+  {
+    "id": 25,
+    "issue": "Car alarm goes off randomly",
+    "reasons": [
+      "Low car battery charge",
+      "Faulty hood latch sensor",
+      "Overly sensitive shock sensor",
+      "Corroded battery terminals"
+    ]
+  },
+  {
+    "id": 26,
+    "issue": "Difficulty shifting gears (manual)",
+    "reasons": [
+      "Worn clutch",
+      "Low clutch fluid",
+      "Air in the clutch line",
+      "Damaged shifter cable or linkage"
+    ]
+  },
+  {
+    "id": 27,
+    "issue": "Car radio not working",
+    "reasons": [
+      "Blown fuse",
+      "Wiring issue",
+      "Internal failure of the radio unit",
+      "Antenna problem"
+    ]
+  },
+  {
+    "id": 28,
+    "issue": "Musty smell from A/C vents",
+    "reasons": [
+      "Mold or mildew buildup in the evaporator core",
+      "Clogged cabin air filter",
+      "Blocked A/C drain line"
+    ]
+  },
+  {
+    "id": 29,
+    "issue": "Tire pressure light (TPMS) is on",
+    "reasons": [
+      "One or more tires are underinflated",
+      "Faulty TPMS sensor",
+      "Significant change in outside temperature",
+      "Spare tire pressure is low (on some models)"
+    ]
+  },
+  {
+    "id": 30,
+    "issue": "Engine stalls unexpectedly",
+    "reasons": [
+      "Clogged fuel filter",
+      "Faulty fuel pump",
+      "Problem with the ignition system",
+      "Bad alternator"
+    ]
+  },
+  {
+    "id": 31,
+    "issue": "Whining noise when turning the steering wheel",
+    "reasons": [
+      "Low power steering fluid",
+      "Failing power steering pump",
+      "Air in the power steering system",
+      "Worn steering rack"
+    ]
+  },
+  {
+    "id": 32,
+    "issue": "ABS light is on",
+    "reasons": [
+      "Faulty wheel speed sensor",
+      "Low brake fluid",
+      "Problem with the ABS control module",
+      "Damaged sensor wiring"
+    ]
+  },
+  {
+    "id": 33,
+    "issue": "Car hesitates during acceleration",
+    "reasons": [
+      "Clogged fuel filter or injectors",
+      "Bad throttle position sensor",
+      "Worn spark plugs",
+      "Dirty mass air flow sensor"
+    ]
+  },
+  {
+    "id": 34,
+    "issue": "Horn is not working",
+    "reasons": [
+      "Blown fuse",
+      "Faulty horn relay",
+      "Bad horn switch (clock spring)",
+      "Damaged wiring or horn itself"
+    ]
+  },
+  {
+    "id": 35,
+    "issue": "Windshield wipers won't move",
+    "reasons": [
+      "Blown fuse",
+      "Faulty wiper motor",
+      "Damaged wiper linkage",
+      "Bad wiper switch"
+    ]
+  },
+  {
+    "id": 36,
+    "issue": "Car doors won't lock or unlock with remote",
+    "reasons": [
+      "Dead battery in the key fob",
+      "Faulty door lock actuator",
+      "Blown fuse",
+      "Programming issue with the key fob"
+    ]
+  },
+  {
+    "id": 37,
+    "issue": "Engine makes a knocking or pinging noise",
+    "reasons": [
+      "Using the wrong octane fuel",
+      "Carbon buildup in the cylinders",
+      "Engine is overheating",
+      "Ignition timing is off"
+    ]
+  },
+  {
+    "id": 38,
+    "issue": "Car key won't turn in ignition",
+    "reasons": [
+      "Steering wheel is locked",
+      "Worn or damaged key",
+      "Faulty ignition lock cylinder",
+      "Car is not in Park or Neutral"
+    ]
+  },
+  {
+    "id": 39,
+    "issue": "Trunk won't open",
+    "reasons": [
+      "Faulty trunk latch",
+      "Broken cable or wiring",
+      "Valet mode is enabled",
+      "Blown fuse"
+    ]
+  },
+  {
+    "id": 40,
+    "issue": "Rattling noise from under the car",
+    "reasons": [
+      "Loose exhaust system heat shield",
+      "Damaged catalytic converter (internal components are loose)",
+      "Worn suspension component like a sway bar link"
+    ]
+  },
+  {
+    "id": 41,
+    "issue": "Car smells like gasoline",
+    "reasons": [
+      "Leaking fuel line or injector",
+      "Loose or faulty gas cap",
+      "Problem with the evaporative emissions (EVAP) system"
+    ]
+  },
+  {
+    "id": 42,
+    "issue": "Sweet smell from engine area",
+    "reasons": [
+      "Coolant (antifreeze) leak",
+      "Leaking heater core",
+      "Radiator or hose leak"
+    ]
+  },
+  {
+    "id": 43,
+    "issue": "Cruise control not working",
+    "reasons": [
+      "Blown fuse",
+      "Faulty brake pedal switch",
+      "Bad cruise control switch",
+      "Damaged speed sensor"
+    ]
+  },
+  {
+    "id": 44,
+    "issue": "Dashboard lights flicker",
+    "reasons": [
+      "Loose battery connection",
+      "Failing alternator",
+      "Bad ground connection",
+      "Old battery"
+    ]
+  },
+  {
+    "id": 45,
+    "issue": "Heater is not blowing hot air",
+    "reasons": [
+      "Low coolant level",
+      "Faulty thermostat",
+      "Clogged heater core",
+      "Malfunctioning blend door actuator"
+    ]
+  },
+  {
+    "id": 46,
+    "issue": "Engine cranks but won't start",
+    "reasons": [
+      "No fuel getting to the engine (bad fuel pump or filter)",
+      "No spark (faulty ignition coil, crank sensor)",
+      "Timing belt or chain has failed"
+    ]
+  },
+  {
+    "id": 47,
+    "issue": "Unusual tire wear",
+    "reasons": [
+      "Incorrect wheel alignment",
+      "Improper tire inflation (over or under)",
+      "Worn suspension components (shocks, struts)",
+      "Tires need to be balanced"
+    ]
+  },
+  {
+    "id": 48,
+    "issue": "Airbag light is on",
+    "reasons": [
+      "Faulty sensor in the SRS system",
+      "Depleted backup battery for the airbag system",
+      "Problem with the clock spring in the steering wheel",
+      "Seat belt sensor issue"
+    ]
+  },
+  {
+    "id": 49,
+    "issue": "Crack in windshield is spreading",
+    "reasons": [
+      "Temperature changes causing glass to expand and contract",
+      "Vibrations and stress from driving",
+      "Moisture freezing and expanding inside the crack"
+    ]
+  },
+  {
+    "id": 50,
+    "issue": "Fluid leaking from the center of the car",
+    "reasons": [
+      "Transmission fluid leak",
+      "Transfer case leak (on AWD/4WD vehicles)",
+      "Exhaust condensation (normal water dripping)"
+    ]
+  }
+]

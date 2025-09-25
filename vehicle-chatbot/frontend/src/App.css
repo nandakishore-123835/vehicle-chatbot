@@ -1,0 +1,93 @@
+/* Define color variables for light and dark themes */
+:root {
+  --background-color-light: #ffffff;
+  --text-color-light: #2c3e50;
+  --header-bg-light: #f8f9fa;
+  --header-text-light: #343a40;
+  --toggle-bg-light: #e9ecef;
+  --toggle-text-light: #495057;
+  --toggle-hover-bg-light: #dee2e6;
+
+  --background-color-dark: #343541;
+  --text-color-dark: #ececf1;
+  --header-bg-dark: #202123;
+  --header-text-dark: #ffffff;
+  --toggle-bg-dark: #444654;
+  --toggle-text-dark: #ffffff;
+  --toggle-hover-bg-dark: #565869;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* Apply theme colors */
+body.light {
+  background-color: var(--background-color-light);
+  color: var(--text-color-light);
+}
+
+body.dark {
+  background-color: var(--background-color-dark);
+  color: var(--text-color-dark);
+}
+
+
+.App {
+  text-align: center;
+}
+
+.App-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* Theme-specific header styles */
+.App.light .App-header {
+  background-color: var(--header-bg-light);
+  color: var(--header-text-light);
+}
+
+.App.dark .App-header {
+  background-color: var(--header-bg-dark);
+  color: var(--header-text-dark);
+}
+
+.theme-toggle {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+/* Theme-specific button styles */
+.App.light .theme-toggle {
+  background-color: var(--toggle-bg-light);
+  color: var(--toggle-text-light);
+}
+
+.App.dark .theme-toggle {
+  background-color: var(--toggle-bg-dark);
+  color: var(--toggle-text-dark);
+}
+
+.App.light .theme-toggle:hover {
+  background-color: var(--toggle-hover-bg-light);
+}
+
+.App.dark .theme-toggle:hover {
+  background-color: var(--toggle-hover-bg-dark);
+}
